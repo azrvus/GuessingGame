@@ -17,3 +17,6 @@ while True:
             break
     except ValueError:
         print("Please enter a whole number.")
+    except (EOFError, KeyboardInterrupt):
+        print("\nThanks for playing!")
+        break
